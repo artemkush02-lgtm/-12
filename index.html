@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебные проекты Артёма Кушнарёва по веб-разработке и ИИ">
+  <title>Моё портфолио · Артём Кушнарёв</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="projects.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <aside class="rail">
+    <a class="identity" href="#main"><span class="mark" aria-hidden="true">АК</span><strong>Артём<br>Кушнарёв</strong></a>
+    <nav aria-label="Разделы"><a href="#work">Работы</a><a href="#about">Обо мне</a><a href="#next">Планы</a></nav>
+    <a class="profile" href="https://github.com/artemkush02-lgtm/" target="_blank" rel="noopener">Профиль GitHub ↗</a>
+  </aside>
+  <main id="main">
+    <header class="intro">
+      <p class="role">Начинающий AI-разработчик</p>
+      <h1>Моё портфолио</h1>
+      <p class="lede">От первой страницы до приложения, которое ищет фильмы по жанру и настроению.</p>
+      <a class="primary" href="#work">Смотреть проекты <span aria-hidden="true">↓</span></a>
+    </header>
+    <section id="work" aria-labelledby="work-title">
+      <div class="section-bar"><h2 id="work-title">Работы</h2><div class="filters" id="filters" aria-label="Фильтр по типу проекта"></div></div>
+      <p id="result-count" class="visually-hidden" role="status"></p>
+      <div class="projects" id="projects"></div>
+      <noscript>Включите JavaScript, чтобы открыть карточки проектов.</noscript>
+    </section>
+    <div class="profile-grid">
+      <section id="about">
+        <h2>Обо мне</h2>
+        <p>Меня зовут Артём Кушнарёв. Изучаю программирование и искусственный интеллект. Мне интересно делать сайты, браузерные игры и приложения с ИИ. В будущем хочу научиться объяснять разработку тем, кто только начинает.</p>
+        <h3>Что использовал в проектах</h3>
+        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Canvas</li><li>JSON</li><li>localStorage</li><li>Apps Script</li><li>Google Sheets</li><li>Telegram Bot API</li><li>Python</li><li>Streamlit</li><li>TMDB API</li></ul>
+      </section>
+      <section id="next">
+        <h2>Что дальше</h2>
+        <ol class="next-list">
+          <li><strong>Выпустить браузерную игру.</strong> Придумать несколько уровней и проверить управление с игроками.</li>
+          <li><strong>Сделать AI-ассистента для обучения.</strong> Хочу, чтобы он объяснял код на небольших примерах.</li>
+          <li><strong>Поделиться опытом.</strong> Записать разбор проекта так, чтобы новичок смог повторить его самостоятельно.</li>
+        </ol>
+      </section>
+    </div>
+    <footer><span>Артём Кушнарёв</span><a href="https://github.com/artemkush02-lgtm/" target="_blank" rel="noopener">GitHub ↗</a><a href="#main">Наверх ↑</a></footer>
+  </main>
+</body>
+</html>
